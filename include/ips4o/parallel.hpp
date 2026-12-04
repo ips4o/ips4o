@@ -206,7 +206,7 @@ void Sorter<Cfg>::processBigTaskPrimary(
 
     using Sorter =
             Sorter<ExtendedConfig<iterator, decltype(shared_->classifier.getComparator()),
-                                  Config<>, SubThreadPool>>;
+                                  typename Cfg::BaseConfig, SubThreadPool>>;
 
     // Create shared data.
     detail::AlignedPtr<typename Sorter::SharedData> partial_shared_ptr(
